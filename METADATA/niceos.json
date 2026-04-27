@@ -1,0 +1,124 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:hatukanezumi:sombok:*:*:*:*:*:*:*:*",
+      "reason": "github hatukanezumi/sombok"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:sombok:sombok:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gcc",
+      "libthai-devel",
+      "libtool",
+      "make"
+    ],
+    "Requires": [
+      "pkgconfig",
+      "sombok(x86-64) = 2.4.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/sombok@2.4.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "091b1b016f825ae91e8e529f26b47150f2b9b6b362eec6dd77c6c5ed4414a49f",
+  "metadata_format": 2,
+  "package_dir": "sombok",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/sombok.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "sombok-2.4.0.tar.gz",
+        "gost12": "e30ef5628f81ebdbf0151a4fc1bbca00e928dd0780e840e9275e2307f2158d97",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "sombok-2.4.0.tar.gz",
+        "remote_url": "https://github.com/hatukanezumi/sombok/archive/sombok-2.4.0.tar.gz",
+        "sha256": "14d9dcd3621bf9d591a7158aeac99b4d4a60296558173be51d57b54b8f9d70a2",
+        "size": 329681,
+        "token": "https://github.com/hatukanezumi/sombok/archive/sombok-2.4.0.tar.gz",
+        "wanted": "sombok-2.4.0.tar.gz"
+      },
+      {
+        "dst_name": "sombok.h",
+        "gost12": "4b47285be63ab49a249d32e7695dfc8700db6c4578efa1d9607609a06f7aeb6c",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "sombok.h",
+        "remote_url": "https://src.fedoraproject.org/rpms/sombok/raw/rawhide/f/sombok.h",
+        "sha256": "a27d1068887bbe66c12129310b9456d034f8fc2697b7ee3a9a121b5ed0b3d7ee",
+        "size": 1149,
+        "token": "https://src.fedoraproject.org/rpms/sombok/raw/rawhide/f/sombok.h",
+        "wanted": "sombok.h"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.4.0-1",
+    "gost12": "f11865025937f87722ff4334b7f200a4f50727d72f6caf40a16ac9b386da03f6",
+    "license": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND (GPL-2.0-or-later OR Artistic-1.0-Perl)",
+    "name_tag": "sombok",
+    "preprocessed_sha256": "34683c1e88fa92e8676658ac4adb899593d4c170e51c86b6977f735621b62dcf",
+    "release": "1",
+    "sha256": "8fcd51fa3e79fd7fbf7921f043c6bd838b3f32af8da6f0bac542a1b3c3269b25",
+    "summary": "Unicode text segmentation library",
+    "url": "http://sf.net/projects/linefold/",
+    "version": "2.4.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "hatukanezumi/sombok"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "sf.net",
+      "src.fedoraproject.org"
+    ]
+  }
+}

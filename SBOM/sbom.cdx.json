@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://sf.net/projects/linefold/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND (GPL-2.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "sombok",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sombok"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8fcd51fa3e79fd7fbf7921f043c6bd838b3f32af8da6f0bac542a1b3c3269b25"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "091b1b016f825ae91e8e529f26b47150f2b9b6b362eec6dd77c6c5ed4414a49f"
+        }
+      ],
+      "purl": "pkg:rpm/sombok@2.4.0-1",
+      "type": "library",
+      "version": "2.4.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "14d9dcd3621bf9d591a7158aeac99b4d4a60296558173be51d57b54b8f9d70a2"
+        }
+      ],
+      "name": "sombok-2.4.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/hatukanezumi/sombok/archive/sombok-2.4.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sombok-2.4.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a27d1068887bbe66c12129310b9456d034f8fc2697b7ee3a9a121b5ed0b3d7ee"
+        }
+      ],
+      "name": "sombok.h",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/sombok/raw/rawhide/f/sombok.h"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sombok.h"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://sf.net/projects/linefold/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "(GPL-1.0-or-later OR Artistic-1.0-Perl) AND (GPL-2.0-or-later OR Artistic-1.0-Perl)"
+          }
+        }
+      ],
+      "name": "sombok",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sombok"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.4.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "8fcd51fa3e79fd7fbf7921f043c6bd838b3f32af8da6f0bac542a1b3c3269b25"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "091b1b016f825ae91e8e529f26b47150f2b9b6b362eec6dd77c6c5ed4414a49f"
+        }
+      ],
+      "purl": "pkg:rpm/sombok@2.4.0-1",
+      "type": "library",
+      "version": "2.4.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
